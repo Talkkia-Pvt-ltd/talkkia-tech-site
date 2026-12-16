@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <script>
+   (function(){var o=Storage.prototype.removeItem;Storage.prototype.removeItem=function(k){if(k==='base44_access_token'){try{var t=this.getItem(k);t&&(document.cookie='base44_sign_out_token='+encodeURIComponent(t)+';path=/api/apps/auth/logout;max-age=60'+(location.protocol!=='https:'?';SameSite=Strict':window.top!==window.self?';SameSite=None;Secure;Partitioned':';SameSite=Strict;Secure'))}catch(e){}}return o.call(this,k)}})();
+  </script>
+  <meta charset="utf-8"/>
+  <link href="/app-icon.jpg" rel="icon" type="image/jpeg"/>
+  <link href="/app-icon.jpg" rel="apple-touch-icon"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <link href="/manifest.json" rel="manifest"/>
+  <meta content="#0B0F1A" name="theme-color"/>
+  <title>
+   Talkkia
+  </title>
+  <meta content="A global social communication app made in Pakistan: private messaging, free voice and video calls, People Nearby, Drops voice posts and built-in translation." name="description"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Talkkia" property="og:site_name"/>
+  <meta content="Talkkia — global social communication app for messaging &amp; calls" property="og:title"/>
+  <meta content="A global social communication app made in Pakistan: private messaging, free voice and video calls, People Nearby, Drops voice posts and built-in translation." property="og:description"/>
+  <meta content="https://talkkia.tech" property="og:url"/>
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/6924644d736b3332801edeb2/e0dff9ea1_logo.png?width=1200&amp;height=630&amp;resize=contain" property="og:image"/>
+  <meta content="summary" name="twitter:card"/>
+  <meta content="Talkkia — global social communication app for messaging &amp; calls" name="twitter:title"/>
+  <meta content="A global social communication app made in Pakistan: private messaging, free voice and video calls, People Nearby, Drops voice posts and built-in translation." name="twitter:description"/>
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/6924644d736b3332801edeb2/e0dff9ea1_logo.png?width=1200&amp;height=630&amp;resize=contain" name="twitter:image"/>
+  <script type="application/ld+json">
+   {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://talkkia.tech/#organization",
+            "name": "Talkkia",
+            "legalName": "Talkkia (Private) Limited",
+            "url": "https://talkkia.tech/",
+            "logo": "https://talkkia.tech/app-icon.jpg",
+            "description": "Talkkia is a global social communication app made in Pakistan, with private messaging, free voice and video calls, People Nearby discovery, Drops voice posts and built-in message translation.",
+            "sameAs": [
+              "https://play.google.com/store/apps/details?id=com.talkkia.android",
+              "https://apps.apple.com/us/app/talkkia/id6670378684"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "support@talkkia.com",
+              "contactType": "customer support",
+              "availableLanguage": "English"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://talkkia.tech/#website",
+            "name": "Talkkia",
+            "url": "https://talkkia.tech/",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://talkkia.tech/#organization" }
+          }
+        ]
+      }
+  </script>
+  <script crossorigin="" src="/assets/index-DGzlkFRD.js" type="module">
+  </script>
+  <link crossorigin="" href="/assets/index-CeXGy3sJ.css" rel="stylesheet"/>
+  <meta content="on" name="base44-analytics"/>
+  <script id="b44-consent-listener">
+   (function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+  </script>
+  <meta content="on" data-source="default" name="base44-visitor-tracking"/>
+  <script id="b44-visitor-tracking">
+   (function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+  </script>
+  <meta content="https://talkkia.tech" name="twitter:url"/>
+  <script>
+   (function () {
+  var titles = {"/home": "Talkkia"};
+  // PascalCase boundaries -> "-", mirroring _PASCAL_BOUNDARY_RE without lookbehind
+  // (old Safari fails to PARSE a lookbehind, taking the whole script down).
+  var dashed = function (s) {
+    return s.replace(/([a-z0-9])([A-Z])/g, "$1-$2").replace(/([A-Z])([A-Z][a-z])/g, "$1-$2");
+  };
+  var decode = function (s) {
+    // A %2F inside ONE segment must not become a structural separator: /blog/foo%2Fbar is a
+    // dynamic slug, and letting it split would match a static /blog/foo/bar and write ITS title.
+    try { var d = decodeURIComponent(s); return d.indexOf("/") < 0 ? d : s; } catch (e) { return s; }
+  };
+  var segments = function (path) { return path.split("/").filter(Boolean).map(decode); };
+  var norm = function (path) {
+    var parts = segments(path).map(function (s) { return dashed(s).toLowerCase(); });
+    return parts.length ? "/" + parts.join("/") : "/";
+  };
+  var lastPath = location.pathname, written = document.title, on = true;
+  var sync = function () {
+    // Path only: a hash/query change is the same page, and the SDK strips its own auth
+    // params with replaceState -- neither must clobber a server-rendered title in place.
+    if (!on || location.pathname === lastPath) return;
+    lastPath = location.pathname;
+    if (document.title !== written) { on = false; return; }
+    // Write ONLY a title the map proves. An unmapped path is a dynamic route (/blog/:slug) the
+    // map cannot carry, and writing a placeholder there is destructive, not merely vague: the
+    // prerender worker runs no setUserAgent, so its capture browser reads as human and executes
+    // this script, and coordinator.js's settle wait explicitly tolerates a full navigation --
+    // a redirect landing on an unmapped path would bake the placeholder into the stored
+    // snapshot. Leaving the title alone degrades to today's behavior instead.
+    // Exact lookup only. A dash-stripped retry here would let a genuinely different /set-up
+    // claim /setup: the map carries a dash-free key only where a PascalCase boundary put the
+    // dashes there, and the client cannot tell the two apart. The map emits every reachable
+    // shape per segment instead (_client_url_variants).
+    var title = titles[norm(location.pathname)];
+    if (title === undefined) return;
+    document.title = title;
+    // Re-read: the setter stores verbatim but the getter strips and collapses whitespace, so
+    // keeping the assigned string would make the next sync() read our own write as the app's.
+    written = document.title;
+  };
+  var wrap = function (fn) {
+    // The history entry is already pushed by the time sync() runs, so a throw here would
+    // surface inside the host app's router and break navigation. This is injected into apps
+    // we cannot test, so it swallows rather than trusting the trace.
+    return function () {
+      var r = fn.apply(this, arguments);
+      try { sync(); } catch (e) {}
+      return r;
+    };
+  };
+  history.pushState = wrap(history.pushState);
+  history.replaceState = wrap(history.replaceState);
+  window.addEventListener("popstate", sync);
+})();
+  </script>
+  <meta content="yes" name="mobile-web-app-capable"/>
+  <meta content="black" name="apple-mobile-web-app-status-bar-style"/>
+  <meta content="Talkkia" name="apple-mobile-web-app-title"/>
+  <link href="https://talkkia.tech" rel="canonical"/>
+ </head>
+ <body>
+  <div id="root">
+   <div data-seo-source="builder" id="seo-snapshot" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+    <main>
+     <header>
+      <h1>
+       Talkkia
+      </h1>
+      <p>
+       Connect with anyone, anywhere, without language barriers. Talkkia offers real-time chat with instant translation, audio &amp; video calls, nearby people discovery, and a step counter.
+      </p>
+     </header>
+     <nav aria-label="Pages">
+      <h2>
+       Pages
+      </h2>
+      <ul>
+       <li>
+        <a href="/Contact">
+         Contact
+        </a>
+       </li>
+       <li>
+        <a href="/ContactUs">
+         Contact Us
+        </a>
+       </li>
+       <li>
+        <a href="/CustomerService">
+         Customer Service
+        </a>
+       </li>
+       <li>
+        <a href="/DeleteData">
+         Delete Data
+        </a>
+       </li>
+       <li>
+        <a href="/DeleteMyData">
+         Delete My Data
+        </a>
+       </li>
+       <li>
+        <a href="/Features">
+         Features
+        </a>
+       </li>
+       <li>
+        <a href="/PrivacyPolicy">
+         Privacy Policy
+        </a>
+       </li>
+       <li>
+        <a href="/TermsOfService">
+         Terms Of Service
+        </a>
+       </li>
+       <li>
+        <a href="/About">
+         About
+        </a>
+       </li>
+       <li>
+        <a href="/FAQ">
+         Faq
+        </a>
+       </li>
+       <li>
+        <a href="/Messaging">
+         Messaging
+        </a>
+       </li>
+       <li>
+        <a href="/VoiceAndVideoCalls">
+         Voice And Video Calls
+        </a>
+       </li>
+       <li>
+        <a href="/PeopleNearby">
+         People Nearby
+        </a>
+       </li>
+       <li>
+        <a href="/Drops">
+         Drops
+        </a>
+       </li>
+       <li>
+        <a href="/MessageTranslation">
+         Message Translation
+        </a>
+       </li>
+       <li>
+        <a href="/Halfway">
+         Halfway
+        </a>
+       </li>
+      </ul>
+     </nav>
+    </main>
+   </div>
+  </div>
+ </body>
+</html>

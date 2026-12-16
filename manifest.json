@@ -1,0 +1,17 @@
+{
+  "name": "Talkkia",
+  "short_name": "Talkkia",
+  "description": "Talkkia is a Pakistani social communication app with private messaging, voice and video calls, People Nearby discovery, Drops voice posts and built-in message translation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F1A",
+  "theme_color": "#0B0F1A",
+  "icons": [
+    {
+      "src": "/app-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
